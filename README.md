@@ -2,6 +2,29 @@
 
 A clean, modern social media application with a responsive design built using React, Node.js, and SQLite. Features user authentication, media uploads, profiles, and topic-based content browsing.
 
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?logo=antdesign&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+
+<p align="center">
+  <img src="docs/screenshots/home-feed.png" alt="Home feed showing posts from followed users" width="300">
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/discover.png" alt="Discover page with a list of topics" width="260"><br>Discover topics</td>
+    <td align="center"><img src="docs/screenshots/profile.png" alt="Profile page with follower counts and a grid of posts" width="260"><br>Profile with posts</td>
+    <td align="center"><img src="docs/screenshots/create-post.png" alt="Create post form with an image preview, description and topic" width="260"><br>Create a post</td>
+  </tr>
+</table>
+
+The screenshots show demo accounts and generated demo images, captured at a phone-sized viewport.
+
 ## Features
 
 ### User Authentication
